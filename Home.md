@@ -7,7 +7,7 @@
 Для установки и запуска бота Построчно на своем сервере, выполните следующие шаги:
 
 1. Склонируйте репозиторий с проектом:
-> git clone https://github.com/your_username/your_repository.git
+> git clone https://https://github.com/DmitryKhokhl0v/Python_bot_quest
 2. Перейдите в каталог проекта:
 > cd your_repository
 3. Установите необходимые зависимости.
